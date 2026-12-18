@@ -2,14 +2,14 @@ cask "snowconvert-ai-pr" do
   name "snowflake-scai-cli"
   desc "AI-powered CLI tool for automated code migration to Snowflake (Preview)"
   homepage "https://docs.snowflake.com/en/migrations/snowconvert-docs/overview"
-  version "2.58.0-Pr"
+  version "2.58.1-Pr"
 
   arch_suffix = Hardware::CPU.intel? ? "x64" : "arm64"
 
   if Hardware::CPU.intel?
-    sha256 "384a91c1b17beac1176f3e32f4df5890d7d2ab703366ee114db2f81a7f5cc465"
+    sha256 "9258642fb8ddc60264a27e6bd87247c30f8f1327184179490c527a2878481e08"
   else
-    sha256 "45257f90abb1371a61318da9104855118fc6fd6d1b26fdce80ce3217994c7879"
+    sha256 "d9f91dde73a1da1057feacca156d10f99da4db3020848948fcbfc8730dab7509"
   end
 
   url "https://snowconvert.snowflake.com/storage/darwin_#{arch_suffix}/beta/cli/snowflake-scai-cli-#{version}-darwin-#{arch_suffix}.pkg"
